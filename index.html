@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data-Viz PLayground</title>
+
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel='preconnect' href='https://fonts.googleapis.com'>
+    <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+    <link
+        href='https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&family=Noto+Sans:wght@100;200;300;400;500;600;700;800;900&family=Open+Sans:wght@300;400;500;600;700;800&family=Oswald:wght@200;300;400;500;600;700&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Raleway:wght@100;200;300;400;500;600;700;800;900&family=Roboto+Mono:wght@100;200;300;400;500;600;700&family=Roboto:wght@100;300;400;500;700;900&family=Single+Day&display=swap'
+        rel='stylesheet'>
+</head>
+
+<body>
+    <h1>Interactive Data-Viz Playground</h1>
+
+    <div id="drop-zone" class="drop-zone">
+        <input type="file" id="fileInput" accept="text/*, .xlsx,xls,.md,.json" hidden />
+        <p>Drop any Text File here</p>
+    </div>
+
+    <!-- Info about data  -->
+    <div id="dataInfo">
+        No File Loaded...
+    </div>
+
+    <!-- edior tools  -->
+    <div id="editor-tools">
+        <button id="full-screen">Full Screen</button>
+        <button id="downloadBtn">Download</button>
+    </div>
+
+    <!-- editor  -->
+    <div id="editor"></div>
+
+    <!-- canvas  -->
+    <canvas id="viz"></canvas>
+
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.53.0/min/vs/editor/editor.main.js"></script> -->
+
+    <script src="https://cdn.jsdelivr.net/npm/monaco-editor@latest/min/vs/loader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@latest/dist/xlsx.full.min.js"></script>
+
+    <script>
+        require.config({ paths: { 'vs': 'https://cdn.jsdelivr.net/npm/monaco-editor@latest/min/vs' } });
+
+    </script>
+
+    <script type="module" src="src/js/main.js"></script>
+
+</body>
+
+</html>
