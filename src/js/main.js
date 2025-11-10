@@ -33,7 +33,7 @@ dropZone.addEventListener("drop", (e) => {
 })
 
 fullScreen.addEventListener("click", () => {
-    window.open("/show.html")
+    window.open("/Data-viz/show.html")
 })
 
 
